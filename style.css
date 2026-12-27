@@ -406,3 +406,4 @@ header .brand .blogo{filter:drop-shadow(0 0 1px #f3e3b0) drop-shadow(0 0 2px #f3
 @media(max-width:560px){.vgrid{grid-template-columns:1fr 1fr;gap:12px}.vbody b{font-size:15px}.vbody small{display:none}.vthumb:after{width:40px;height:40px;background-size:24px}}
 @media(min-width:800px){.vgrid{grid-template-columns:repeat(4,1fr)}}
 .vfig{max-width:620px;margin:1.6rem auto}.vfig img{max-width:100%;height:auto;border-radius:12px;display:block}
+header .lang{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:#efe3cc;font-size:15px;white-space:nowrap}header .lang:hover{color:#f2b49a}
